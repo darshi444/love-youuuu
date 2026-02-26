@@ -1,0 +1,48 @@
+function createFinalPopup(){
+
+    let popup2 = document.createElement("div");
+    popup2.className = "window";
+    popup2.style.position = "absolute";
+    popup2.style.top = "55%";
+    popup2.style.left = "55%";
+    popup2.style.transform = "translate(-50%, -50%)";
+
+    popup2.innerHTML = `
+        <div class="title-bar">
+            <span>System Message</span>
+            <div class="close">X</div>
+        </div>
+        <div class="content">
+            love you Meghal Chhetri, you do not need a cs dude
+        </div>
+    `;
+
+    document.body.appendChild(popup2);
+
+    // Create third popup after short delay
+    setTimeout(()=>{
+        createEscapePopup();
+    },1000);
+}
+
+function createEscapePopup(){
+
+    let popup3 = document.createElement("div");
+    popup3.className = "window";
+    popup3.style.position = "absolute";
+    popup3.style.top = "62%";
+    popup3.style.left = "62%";
+    popup3.style.transform = "translate(-50%, -50%)";
+
+    popup3.innerHTML = `
+        <div class="title-bar">
+            <span>System Message</span>
+            <div class="close">X</div>
+        </div>
+        <div class="content">
+            You cannot escape this friendship.
+        </div>
+    `;
+
+    document.body.appendChild(popup3);
+}
